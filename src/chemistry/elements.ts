@@ -1,0 +1,1 @@
+import els from '../../data/elements.json'; export type Element=typeof els[number]; export const ELEMENTS=els as Element[]; export const getElement=(s:string)=>ELEMENTS.find(e=>e.symbol===s||e.name.toLowerCase()===s.toLowerCase());

@@ -1,0 +1,1 @@
+import {create} from 'zustand'; type S={selectedSymbol:string|null,mode:string,performance:boolean,set:(p:Partial<S>)=>void}; export const useStore=create<S>((set)=>({selectedSymbol:'O',mode:'ball-stick',performance:false,set:(p)=>set(p)}));

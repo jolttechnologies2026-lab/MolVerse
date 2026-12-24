@@ -1,0 +1,98 @@
+[
+  {
+    "id": "comb-h2",
+    "equation": "2H2 + O2 -> 2H2O",
+    "reactants": [
+      {
+        "formula": "H2",
+        "coeff": 2
+      },
+      {
+        "formula": "O2",
+        "coeff": 1
+      }
+    ],
+    "products": [
+      {
+        "formula": "H2O",
+        "coeff": 2
+      }
+    ],
+    "conditions": "Spark / flame",
+    "explanation": "Hydrogen combustion."
+  },
+  {
+    "id": "comb-c",
+    "equation": "C + O2 -> CO2",
+    "reactants": [
+      {
+        "formula": "C",
+        "coeff": 1
+      },
+      {
+        "formula": "O2",
+        "coeff": 1
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "coeff": 1
+      }
+    ],
+    "conditions": "Combustion",
+    "explanation": "Carbon combustion."
+  },
+  {
+    "id": "neut",
+    "equation": "HCl + NaOH -> NaCl + H2O",
+    "reactants": [
+      {
+        "formula": "HCl",
+        "coeff": 1
+      },
+      {
+        "formula": "NaOH",
+        "coeff": 1
+      }
+    ],
+    "products": [
+      {
+        "formula": "NaCl",
+        "coeff": 1
+      },
+      {
+        "formula": "H2O",
+        "coeff": 1
+      }
+    ],
+    "conditions": "Aqueous, room temp",
+    "explanation": "Neutralisation."
+  },
+  {
+    "id": "photo",
+    "equation": "6CO2 + 6H2O -> C6H12O6 + 6O2",
+    "reactants": [
+      {
+        "formula": "CO2",
+        "coeff": 6
+      },
+      {
+        "formula": "H2O",
+        "coeff": 6
+      }
+    ],
+    "products": [
+      {
+        "formula": "C6H12O6",
+        "coeff": 1
+      },
+      {
+        "formula": "O2",
+        "coeff": 6
+      }
+    ],
+    "conditions": "Light, chlorophyll",
+    "explanation": "Photosynthesis."
+  }
+]

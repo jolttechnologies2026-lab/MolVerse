@@ -1,0 +1,8 @@
+{
+  "sources": [
+    "IUPAC/CIAAW standard atomic weights via PubChem/NIST. Small-molecule geometries: H2O 104.5, CO2 180, CH4 109.5, NH3 107, O3 116.8 from PubChem/NIST textbooks.",
+    "PubChem https://pubchem.ncbi.nlm.nih.gov, NIST WebBook https://webbook.nist.gov",
+    "Complex organics marked coordinatesApproximate are schematic educational models, not quantum-optimised."
+  ],
+  "license": "Code MIT, facts attributed."
+}
