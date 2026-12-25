@@ -21,5 +21,5 @@ const out=[],log=[];old.forEach((m,i)=>{const {atoms,bonds}=parse(SMI[i]);const 
 const want=parseFormula(m.formula),same=JSON.stringify(Object.entries(comp).sort())===JSON.stringify(Object.entries(want).sort());if(!same)log.push('MISMATCH '+i+' '+m.name);
 let mass=0;for(const [e,c] of Object.entries(want))mass+=W[e]*c;mass=Math.round(mass*1000)/1000;
 const name=i===42?'Glycylglycine':i===55?'Galactose':m.name,desc=i===55?'Galactose (ring connectivity only; stereochemistry not encoded).':m.description;
-out.push({...m,name,description:desc,molecularWeight:mass,atoms:atoms.map((a,k)=>({symbol:a.symbol,...P[k]})),bonds,smiles:SMI[i],ionic:atoms.some(a=>['Na','K','Ca','Mg','Fe','Cu','Mn'].includes(a.symbol)),coordinatesApproximate:true,geometryVerified:false})});
+out.push({...m,name,description:desc,molecularWeight:mass,atoms:atoms.map((a,k)=>({symbol:a.symbol,...P[k]})),bonds,smiles:SMI[i],ionic:m.formula==='NH5O'||atoms.some(a=>['Na','K','Ca','Mg','Fe','Cu','Mn'].includes(a.symbol)),coordinatesApproximate:true,geometryVerified:false})});
 fs.writeFileSync('data/molecules.json',JSON.stringify(out,null,1));console.log(out.length,'molecules; problems:',log.join('; ')||'none')

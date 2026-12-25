@@ -2239,7 +2239,7 @@
   ],
   "coordinatesApproximate": true,
   "smiles": "[NH4].[OH]",
-  "ionic": false,
+  "ionic": true,
   "geometryVerified": false
  },
  {
