@@ -1,0 +1,6 @@
+import React from 'react';import {Text,Pressable,View} from 'react-native';import {COLORS as C} from '../theme/colors';
+export const Card=({children,style,onPress}:any)=>{const s={backgroundColor:C.surface,borderColor:C.border,borderWidth:1,borderRadius:16,padding:14,...style};return onPress?<Pressable onPress={onPress} style={s}>{children}</Pressable>:<View style={s}>{children}</View>};
+export const Btn=({label,onPress,on,primary}:any)=><Pressable onPress={onPress} style={{minHeight:44,paddingHorizontal:14,justifyContent:'center',alignItems:'center',borderRadius:12,margin:3,backgroundColor:primary?C.cyan:on?C.blue:C.surface,borderWidth:1,borderColor:C.border}}><Text style={{color:primary?'#001018':C.text,fontWeight:'600'}}>{label}</Text></Pressable>;
+export const H1=({children}:any)=><Text style={{color:C.text,fontSize:24,fontWeight:'800'}}>{children}</Text>;
+export const Muted=({children,style}:any)=><Text style={[{color:C.muted,fontSize:13},style]}>{children}</Text>;
+export const Empty=({title,hint}:any)=><View style={{alignItems:'center',padding:32}}><Text style={{fontSize:40}}>🧪</Text><Text style={{color:C.text,fontSize:18,marginTop:8}}>{title}</Text><Muted style={{textAlign:'center',marginTop:4}}>{hint}</Muted></View>;
